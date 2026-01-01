@@ -1,85 +1,18 @@
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=DC143C&center=true&lines=Welcome+to+My+GitHub+Profile;Exploring+the+world+of+code;Sharing+my+projects+and+learnings;Enjoy+your+stay!&width=600&height=180">
-</p>
+# 💫 About Me:
+🔭 I’m currently working on<br>Android tools, Nothing OS/Glyph customizations, JSON-based configurations, and productivity utilities.<br><br>👯 I’m looking to collaborate on<br>Open-source Android projects, system customization tools, automation scripts, and developer utilities.<br><br>🤝 I’m looking for help with<br>Advanced Android system tuning, performance optimization, and scalable open-source project ideas.<br><br>🌱 I’m currently learning<br>Android internals, automation workflows, clean architecture, and modern open-source practices.<br><br>💬 Ask me about<br>Android customization, Nothing OS, GitHub tools, JSON configs, open-source apps, and optimization tips.<br><br>⚡ Fun fact<br>I enjoy turning complex Android and system problems into simple, practical solutions 🚀
 
-<h2 align="center">
-    ──「Speed 10x 𝖯𝗋𝗈𝖿𝗂𝗅𝖾 」──
-</h2>
 
-<div style="display: flex;">
-  <div style="flex: 1;">
+## 🌐 Socials:
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/@soul.kriish) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/@Hemant1X) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:contacthemant@cc.cc) 
 
-# Hi there! 👋
-
-Welcome to my GitHub profile! I'm a passionate Python developer who loves creating impactful and innovative projects. 
-I like to follow the people with good projects but little followers. 😊
-
-Here's a bit more about me:
-<p align="center">
-<img src="https://envs.sh/BHP.jpg">
-</p>
-
-<br>
-
-## 🌟 About Me
-
-- 💻 I specialize in Python, but I enjoy exploring other technologies and languages as well.
-- 🚀 I'm always eager to learn new things and take on new challenges.
-- 🎓 I believe in the power of knowledge-sharing and open source.
-
-## 🛠️ Tech Stack
-
-- **Languages:** Python, JavaScript, HTML, CSS
-- **Frameworks:** Django, Flask, React
-- **Tools:** Git, Docker, VS Code
-- **Databases:** PostgreSQL, MongoDB
-
-## Here is some of the projects I've worked on
-
-- ❤  [Auto Filter](https://github.com/Speed10x/Riya_V5.1-Backup-) - ᴛʜᴇ ᴍᴏsᴛ ᴩᴏᴡᴇʀғᴜʟ ᴛᴇʟᴇɢʀᴀᴍ ᴀᴜᴛᴏғɪʟᴛᴇʀ bot + ᴍᴀɴᴀɢᴇᴍᴇɴᴛ ʙᴏᴛ ᴀɴᴅ ɪ ʜᴀᴠᴇ sᴏᴍᴇ ᴀᴡᴇsᴏᴍᴇ ᴀɴᴅ ᴜsᴇғᴜʟ ғᴇᴀᴛᴜʀᴇs.
-- 📽️ [File Store](https://github.com/Speed10x/FileStore-Sneha-V3) - A Telegram Advance Bot to store Posts and Documents and it can Access by Special Links. 
+# 💻 Tech Stack:
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![AmazonDynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Meta](https://img.shields.io/badge/Meta-%230467DF.svg?style=for-the-badge&logo=Meta&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.vercel.app/api?username=Speed10x&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://nirzak-streak-stats.vercel.app/?user=Speed10x&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Speed10x&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ---
+[![](https://visitcount.itsvg.in/api?id=Speed10x&icon=0&color=0)](https://visitcount.itsvg.in)
 
-## Here is tech stacks I know and use 🛠
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=proyato&langs_count=10" align="right" width="300px">
-
-![Javascript](https://img.shields.io/badge/-Javascript-2f1a47?style=flat&logo=javascript)&nbsp;
-![Typescript](https://img.shields.io/badge/-Typescript-2f1a47?style=flat&logo=typescript)&nbsp;
-
-![React](https://img.shields.io/badge/-React-2f1a47?style=flat&logo=react)&nbsp;
-![React](https://img.shields.io/badge/-React%20Native-2f1a47?style=flat&logo=react)&nbsp;
-![Node.JS](https://img.shields.io/badge/-Node.JS-2f1a47?style=flat&logo=node.js)&nbsp;
-![HTML5](https://img.shields.io/badge/-HTML5-2f1a47?style=flat&logo=html5)&nbsp;  
-![CSS3](https://img.shields.io/badge/-CSS3-2f1a47?style=flat&logo=css3&logoColor=039be5)&nbsp;
-![Next.JS](https://img.shields.io/badge/-Next.JS-2f1a47?style=flat&logo=next.js)&nbsp;
-![Tailwind CSS](https://img.shields.io/badge/-Tailwind%20CSS-2f1a47?style=flat&logo=tailwindcss)&nbsp;  
-![Markdown](https://img.shields.io/badge/-Markdown-2f1a47?style=flat&logo=markdown)&nbsp;
-![Electron](https://img.shields.io/badge/-Electron-2f1a47?style=flat&logo=electron)&nbsp;
-
-![Git](https://img.shields.io/badge/-Git-2f1a47?style=flat&logo=git)&nbsp;
-![Github](https://img.shields.io/badge/-Github-2f1a47?style=flat&logo=github)&nbsp;
-
-![Profile counter](https://moe-counter.glitch.me/get/@codeflix-bots)
-
-### 🤝 Collaboration
-
-I enjoy collaborating with other developers and learning from their experiences. If you have any exciting projects or ideas, feel free to reach out. Let's create something awesome together!
-
-<br>
-
-### 📫 Contact Me
-
-You can connect with me on various platforms:
-
-- [![telegram](https://img.shields.io/badge/Nick-Telegram-blue?style=for-the-badge&logo=telegram)](https://t.me/maximize0)
-- [![gmail](https://img.shields.io/badge/Primeflix-Gmail-red?style=for-the-badge&logo=gmail)](mailto:princeaemyyt@gmail.com)
-
-<br>
-
-Thanks for visiting my profile! Feel free to explore my repositories, and don't forget to leave a star ⭐️ if you find something interesting!
-<!---
-Speed10x/Speed10x is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
