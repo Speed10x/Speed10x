@@ -1,110 +1,123 @@
-Hey, I'm Hemant Kumar 👋
+Hemant Kumar
 
-<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Developer+%7C+Builder+%7C+Problem+Solver;Building+Products+That+Solve+Real+Problems;Automation+%7C+Web+Development+%7C+Innovation;Turning+Ideas+Into+Reality." alt="Typing SVG" /><br/>I build digital products, automation tools, and solutions that make everyday work smarter.
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=22&duration=3500&pause=1500&color=38BDF8&center=true&vCenter=true&width=650&lines=Software+Developer+%26+Product+Builder;Building+SaaS+%26+Automation+Solutions;Turning+Real+Problems+Into+Software" alt="Introduction" />Building useful digital products through software, automation, and thoughtful engineering.
 
-<a href="https://x.com/soulhemant">
-  <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
+<br/><a href="https://x.com/soulhemant">
+<img src="https://img.shields.io/badge/X-0B0F19?style=flat-square&logo=x&logoColor=white" />
 </a>
 <a href="https://www.linkedin.com/in/hemant-kumar-211b8927a">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LinkedIn-0B0F19?style=flat-square&logo=linkedin&logoColor=0A66C2" />
 </a>
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a><img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=flat-square&color=00D9FF&label=PROFILE+VIEWS" /></div>---
+<a href="https://github.com/Speed10X">
+<img src="https://img.shields.io/badge/GitHub-0B0F19?style=flat-square&logo=github&logoColor=white" />
+</a><img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=flat-square&color=0EA5E9&label=PROFILE+VIEWS" /></div>---
 
-👨‍💻 About Me
+About
 
-I'm Hemant, a technology enthusiast, developer, and independent product builder from India.
+I'm Hemant Kumar, a developer and independent product builder from India.
 
-I enjoy combining technology, automation, and creative problem-solving to build useful digital products.
+I enjoy building software that solves practical problems — from SaaS platforms and web applications to workflow automation and operational dashboards.
 
-- 🚀 Building ConsoleTracking, a SaaS product.
-- ⚙️ Developing automation tools using Google Apps Script.
-- 🌐 Building modern web applications with Next.js and TypeScript.
-- 📊 Creating logistics dashboards and operational management tools.
-- 📱 Exploring productivity applications and Nothing-style UI experiences.
-- 💡 Interested in AI, software engineering, automation, and product development.
+My approach combines functionality, clean interfaces, and efficient engineering.
 
-My philosophy: Build things that solve real problems. Keep them simple, useful, and efficient.
+- Building SaaS products and web applications.
+- Developing automation systems and internal tools.
+- Creating logistics and shipment management dashboards.
+- Exploring AI-powered workflows and modern technologies.
+- Focused on practical solutions and continuous improvement.
 
 ---
 
-🛠️ Tech Stack
+Products & Projects
 
-<div align="center">Languages & Frontend
+01 — ConsoleTracking
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs" />Backend & Database
+A SaaS platform focused on digital tracking workflows.
 
-<img src="https://skillicons.dev/icons?i=nodejs,supabase,firebase,postgres" />Tools & Platforms
+Building a modern web product with an emphasis on usability, performance, and scalable architecture.
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,figma,googlecloud" /></div>---
+Technology: Next.js · TypeScript · Supabase · Dodo Payments · Vercel
 
-🚀 Featured Projects
+"Visit ConsoleTracking →" (https://consoletracking.site)
 
-01. ConsoleTracking
+---
 
-A SaaS platform built to simplify digital tracking workflows.
+02 — Logistics Automation
 
-- Modern web application.
-- Built with Next.js and TypeScript.
-- Supabase backend and authentication.
-- Subscription and payment integration.
-- Deployed on Vercel.
+Automation and management systems for logistics operations.
 
-🔗 Website: https://consoletracking.site
-
-02. Logistics Automation & Dashboards
-
-Building practical tools to improve logistics operations and visibility.
+Developing practical tools that simplify operational workflows and improve visibility.
 
 - Seller performance monitoring.
 - Zero-day seller tracking.
 - Shipment shortage management.
-- Rider-wise task management.
-- Google Sheets and Apps Script integration.
+- Rider task management.
+- Google Sheets automation.
+- Operational reporting dashboards.
 
-03. Productivity Applications
+Technology: Google Apps Script · JavaScript · Google Sheets
 
-Minimal, functional applications focused on everyday productivity.
+---
 
-- Expense management.
-- Price tracking.
+03 — Productivity Tools
+
+Lightweight applications designed around everyday utility.
+
+Exploring simple and functional products with clean user interfaces.
+
+- Expense management tools.
+- Price tracking applications.
 - Reminder and calendar widgets.
 - Water intake tracking.
-- Custom Nothing-inspired interfaces.
+- Custom productivity widgets.
+
+Focus: Minimal UI · User Experience · Automation
 
 ---
 
-📊 GitHub Analytics
+Technology Stack
 
-<div align="center"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" /><img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" /><br/><br/>
+<div align="center">Frontend Development
 
-<img width="70%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" /></div>---
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs&theme=dark" />Backend & Database
 
-📈 Contribution Activity
+<img src="https://skillicons.dev/icons?i=nodejs,supabase,postgres,firebase&theme=dark" />Development & Deployment
 
-<div align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night&hide_border=true&area=true" width="100%" /></div>---
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,figma&theme=dark" /></div>---
 
-🎯 Currently Exploring
+GitHub Statistics
 
-- Advanced web application architecture.
-- AI-powered automation.
-- SaaS product development.
-- Backend systems and database optimization.
-- Better UI/UX and minimal product design.
+<div align="center"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=transparent&hide_border=true&title_color=38BDF8&icon_color=38BDF8&text_color=94A3B8&include_all_commits=true" /><img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=transparent&hide_border=true&title_color=38BDF8&text_color=94A3B8" /><br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=transparent&hide_border=true&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" /></div>---
+
+Contribution Activity
+
+<div align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=00000000&color=94A3B8&line=38BDF8&point=FFFFFF&area=true&area_color=38BDF8&hide_border=true" width="100%" /></div>---
+
+Current Focus
+
+Area| Focus
+SaaS Development| Building and improving digital products
+Web Engineering| Next.js and TypeScript
+Backend Systems| Supabase and database architecture
+Automation| Google Apps Script and workflow optimization
+Product Design| Minimal interfaces and usability
+AI| Exploring practical AI-powered applications
 
 ---
 
-🤝 Let's Connect
+Let's Connect
 
-I'm always interested in technology, innovative ideas, and building useful products.
+Interested in technology, product development, automation, and ideas that solve real-world problems.
 
 <div align="center"><a href="https://x.com/soulhemant">
-  <img src="https://img.shields.io/badge/Follow%20me%20on%20X-000000?style=for-the-badge&logo=x&logoColor=white" />
-</a><a href="https://www.linkedin.com/in/hemant-kumar-211b8927a">
-  <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/Follow_on_X-0F172A?style=for-the-badge&logo=x&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/hemant-kumar-211b8927a">
+<img src="https://img.shields.io/badge/Connect_on_LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" />
 </a><br/><br/>
 
-"Think. Build. Automate. Improve."
+Think clearly. Build intelligently. Improve continuously.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,100:090979&height=120&section=footer" /></div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:075985,100:0EA5E9&height=100&section=footer" /></div>
