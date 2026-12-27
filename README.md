@@ -1,18 +1,110 @@
-# 💫 About Me:
-🔭 I’m currently working on<br>Android tools, Nothing OS/Glyph customizations, JSON-based configurations, and productivity utilities.<br><br>👯 I’m looking to collaborate on<br>Open-source Android projects, system customization tools, automation scripts, and developer utilities.<br><br>🤝 I’m looking for help with<br>Advanced Android system tuning, performance optimization, and scalable open-source project ideas.<br><br>🌱 I’m currently learning<br>Android internals, automation workflows, clean architecture, and modern open-source practices.<br><br>💬 Ask me about<br>Android customization, Nothing OS, GitHub tools, JSON configs, open-source apps, and optimization tips.<br><br>⚡ Fun fact<br>I enjoy turning complex Android and system problems into simple, practical solutions 🚀
+Hey, I'm Hemant Kumar 👋
 
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Developer+%7C+Builder+%7C+Problem+Solver;Building+Products+That+Solve+Real+Problems;Automation+%7C+Web+Development+%7C+Innovation;Turning+Ideas+Into+Reality." alt="Typing SVG" /><br/>I build digital products, automation tools, and solutions that make everyday work smarter.
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/@soul.kriish) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/@Hemant1X) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:contacthemant@cc.cc) 
+<a href="https://x.com/soulhemant">
+  <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/hemant-kumar-211b8927a">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://github.com/YOUR_GITHUB_USERNAME">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a><img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=flat-square&color=00D9FF&label=PROFILE+VIEWS" /></div>---
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![AmazonDynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Meta](https://img.shields.io/badge/Meta-%230467DF.svg?style=for-the-badge&logo=Meta&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Speed10x&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Speed10x&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Speed10x&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+👨‍💻 About Me
+
+I'm Hemant, a technology enthusiast, developer, and independent product builder from India.
+
+I enjoy combining technology, automation, and creative problem-solving to build useful digital products.
+
+- 🚀 Building ConsoleTracking, a SaaS product.
+- ⚙️ Developing automation tools using Google Apps Script.
+- 🌐 Building modern web applications with Next.js and TypeScript.
+- 📊 Creating logistics dashboards and operational management tools.
+- 📱 Exploring productivity applications and Nothing-style UI experiences.
+- 💡 Interested in AI, software engineering, automation, and product development.
+
+My philosophy: Build things that solve real problems. Keep them simple, useful, and efficient.
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Speed10x&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+🛠️ Tech Stack
+
+<div align="center">Languages & Frontend
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs" />Backend & Database
+
+<img src="https://skillicons.dev/icons?i=nodejs,supabase,firebase,postgres" />Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,figma,googlecloud" /></div>---
+
+🚀 Featured Projects
+
+01. ConsoleTracking
+
+A SaaS platform built to simplify digital tracking workflows.
+
+- Modern web application.
+- Built with Next.js and TypeScript.
+- Supabase backend and authentication.
+- Subscription and payment integration.
+- Deployed on Vercel.
+
+🔗 Website: https://consoletracking.site
+
+02. Logistics Automation & Dashboards
+
+Building practical tools to improve logistics operations and visibility.
+
+- Seller performance monitoring.
+- Zero-day seller tracking.
+- Shipment shortage management.
+- Rider-wise task management.
+- Google Sheets and Apps Script integration.
+
+03. Productivity Applications
+
+Minimal, functional applications focused on everyday productivity.
+
+- Expense management.
+- Price tracking.
+- Reminder and calendar widgets.
+- Water intake tracking.
+- Custom Nothing-inspired interfaces.
+
+---
+
+📊 GitHub Analytics
+
+<div align="center"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" /><img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" /><br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" /></div>---
+
+📈 Contribution Activity
+
+<div align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night&hide_border=true&area=true" width="100%" /></div>---
+
+🎯 Currently Exploring
+
+- Advanced web application architecture.
+- AI-powered automation.
+- SaaS product development.
+- Backend systems and database optimization.
+- Better UI/UX and minimal product design.
+
+---
+
+🤝 Let's Connect
+
+I'm always interested in technology, innovative ideas, and building useful products.
+
+<div align="center"><a href="https://x.com/soulhemant">
+  <img src="https://img.shields.io/badge/Follow%20me%20on%20X-000000?style=for-the-badge&logo=x&logoColor=white" />
+</a><a href="https://www.linkedin.com/in/hemant-kumar-211b8927a">
+  <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a><br/><br/>
+
+"Think. Build. Automate. Improve."
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,100:090979&height=120&section=footer" /></div>
